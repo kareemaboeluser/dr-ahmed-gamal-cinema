@@ -116,10 +116,16 @@ footer a{color:var(--dim)}
 }
 @media (min-width:900px){
   .hero{display:block}
-  .inner{max-inline-size:740px;margin-inline:auto;text-align:center}
-  .portrait{margin-block-start:34px;max-inline-size:420px;margin-inline:auto}
-  .portrait img{block-size:min(40svh,360px)}
-  .chart{padding-block-end:calc(var(--pad)*1.2)}
+  .hero{display:grid;grid-template-columns:1fr 1.08fr;column-gap:clamp(40px,5vw,80px);align-items:center;padding-block-end:calc(var(--pad)*1.1)}
+  .inner{max-inline-size:none;margin:0;text-align:start;grid-column:1;grid-row:1}
+  .portrait{margin-block-start:30px;max-inline-size:300px}
+  .portrait img{block-size:min(26svh,240px)}
+  .chart{grid-column:2;grid-row:1;align-self:center;margin:0;padding:0;gap:clamp(8px,1.2vw,18px)}
+  .chart i:nth-child(1){font-size:clamp(44px,7vw,120px)}
+  .chart i:nth-child(2){font-size:clamp(30px,5vw,86px)}
+  .chart i:nth-child(3){font-size:clamp(22px,3.6vw,62px)}
+  .chart i:nth-child(4){font-size:clamp(16px,2.6vw,44px)}
+  .chart i:nth-child(5){font-size:clamp(12px,1.9vw,32px)}
   .sec{padding-inline:calc(var(--pad) + 40px)}
   .paths{grid-template-columns:1fr 1fr}
   .path:nth-child(2){border-block-start:1px solid var(--line)}
