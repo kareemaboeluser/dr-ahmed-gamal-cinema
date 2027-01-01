@@ -105,11 +105,11 @@ footer a{color:var(--dim)}
   .chart i:nth-child(3){animation-name:focus3}
   .chart i:nth-child(4){animation-name:focus4}
   .chart i:nth-child(5){animation-name:focus5}
-  @keyframes focus1{from{filter:blur(9px);opacity:.25}to{filter:blur(0);opacity:1}}
-  @keyframes focus2{from{filter:blur(8px);opacity:.18}to{filter:blur(0);opacity:.9}}
-  @keyframes focus3{from{filter:blur(7px);opacity:.14}to{filter:blur(0);opacity:.78}}
-  @keyframes focus4{from{filter:blur(6px);opacity:.1}to{filter:blur(0);opacity:.62}}
-  @keyframes focus5{from{filter:blur(5px);opacity:.08}to{filter:blur(0);opacity:.46}}
+  @keyframes focus1{from{filter:blur(4.5px);opacity:.6}to{filter:blur(0);opacity:1}}
+  @keyframes focus2{from{filter:blur(4px);opacity:.5}to{filter:blur(0);opacity:.9}}
+  @keyframes focus3{from{filter:blur(3.5px);opacity:.42}to{filter:blur(0);opacity:.78}}
+  @keyframes focus4{from{filter:blur(3px);opacity:.34}to{filter:blur(0);opacity:.62}}
+  @keyframes focus5{from{filter:blur(2.5px);opacity:.26}to{filter:blur(0);opacity:.46}}
 }
 @media (prefers-reduced-motion: reduce){
   .reveal,.hero .inner,.chart i{animation:none!important}
@@ -118,6 +118,8 @@ footer a{color:var(--dim)}
   .hero{display:block}
   .hero{display:grid;grid-template-columns:1fr 1.08fr;column-gap:clamp(40px,5vw,80px);align-items:center;padding-block-end:calc(var(--pad)*1.1)}
   .inner{max-inline-size:none;margin:0;text-align:start;grid-column:1;grid-row:1}
+  .hero h1{font-size:clamp(38px,4.6vw,62px)}
+  .hero .lede{max-inline-size:30ch}
   .portrait{margin-block-start:30px;max-inline-size:300px}
   .portrait img{block-size:min(26svh,240px)}
   .chart{grid-column:2;grid-row:1;align-self:center;margin:0;padding:0;gap:clamp(8px,1.2vw,18px)}
